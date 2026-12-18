@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wnselin.github.io/smmAgency/sitemap.xml

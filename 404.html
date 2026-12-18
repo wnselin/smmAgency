@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 · stranica nije pronađena | 387 Social</title>
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#0d0f0e">
+  <meta name="description" content="404: stranica nije pronađena. Vratite se na početnu ili otvorite englesku verziju demo sajta 387 Social.">
+  <link rel="icon" href="/smmAgency/favicon.ico" sizes="any">
+  <style>
+    @font-face{font-family:"Archivo Expanded";src:url("/smmAgency/assets/fonts/archivo-expanded.woff2") format("woff2");font-weight:600 900;font-display:swap}
+    @font-face{font-family:"Archivo";src:url("/smmAgency/assets/fonts/archivo-body.woff2") format("woff2");font-weight:400 800;font-display:swap}
+    @font-face{font-family:"Newsreader";src:url("/smmAgency/assets/fonts/newsreader-italic.woff2") format("woff2");font-weight:500;font-style:italic;font-display:swap}
+    :root{--ink:#0d0f0e;--paper:#f2f0e8;--green:#02e476;--muted:#b9bfb8}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100svh;display:flex;flex-direction:column;background:var(--ink);color:var(--paper);font-family:"Archivo",Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+    a{color:inherit}
+    :focus-visible{outline:2px solid var(--green);outline-offset:4px}
+    .skip-link{position:absolute;top:8px;left:8px;z-index:10;transform:translateY(-160%);background:var(--green);color:var(--ink);padding:10px 14px;font-weight:700;text-decoration:none;border-radius:2px}
+    .skip-link:focus{transform:none}
+    .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;width:min(100% - 40px,1180px);margin:0 auto;padding:24px 0;border-bottom:1px solid rgba(242,240,232,.18)}
+    .bar img{width:54px;height:auto}
+    .lang{display:flex;gap:14px;font-size:.78rem;font-weight:700;letter-spacing:.1em}
+    .lang a{text-decoration:none;padding:10px 2px}
+    main{flex:1;display:flex;flex-direction:column;justify-content:center;width:min(100% - 40px,1180px);margin:0 auto;padding:32px 0 56px}
+    .code{font-family:"Archivo Expanded",Arial,sans-serif;font-weight:900;font-size:clamp(5rem,19vw,12rem);line-height:.8;letter-spacing:-.06em;color:var(--green)}
+    h1{margin:24px 0 0;max-width:22ch;font-family:"Archivo Expanded",Arial,sans-serif;font-size:clamp(1.9rem,3.6vw,3.1rem);line-height:.98;letter-spacing:-.03em}
+    h1 em{display:block;font-family:"Newsreader",Georgia,serif;font-weight:500;font-size:1.02em;color:var(--green)}
+    p{margin:18px 0 0;max-width:58ch;color:var(--muted);font-size:1rem}
+    .links{display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:32px}
+    .btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 20px;border-radius:2px;background:var(--green);color:var(--ink);font-weight:700;text-decoration:none}
+    .link{display:inline-flex;align-items:center;min-height:48px;color:var(--paper);font-weight:600;text-underline-offset:5px}
+    @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Preskoči na sadržaj / Skip to content</a>
+  <header class="bar">
+    <img src="/smmAgency/assets/img/logo-mark.webp" width="237" height="144" alt="387 Social">
+    <nav class="lang" aria-label="Jezik / Language">
+      <a href="/smmAgency/" hreflang="bs" lang="bs">BS</a>
+      <a href="/smmAgency/en/" hreflang="en" lang="en">EN</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="code" aria-hidden="true">404</div>
+    <h1>Stranica nije pronađena. <em lang="en">Page not found.</em></h1>
+    <p>Link je pogrešan ili je stranica uklonjena. Ovo je demo sajt izmišljene agencije 387 Social.</p>
+    <div class="links">
+      <a class="btn" href="/smmAgency/">Početna</a>
+      <a class="link" href="/smmAgency/en/" hreflang="en" lang="en">English homepage →</a>
+    </div>
+  </main>
+  <footer class="bar" style="border-top:1px solid rgba(242,240,232,.18);border-bottom:0;padding:18px 0;color:var(--muted);font-size:.82rem">
+    <span>© 2026 387 Social (demo)</span>
+    <span>MIT · wnselin</span>
+  </footer>
+</body>
+</html>
