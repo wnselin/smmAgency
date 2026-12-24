@@ -36,7 +36,6 @@
 
   <link rel="preload" href="../assets/fonts/archivo-expanded.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/archivo-body.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="../assets/fonts/newsreader-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../assets/css/styles.css">
   <script src="../assets/js/main.js" defer></script>
 
@@ -156,7 +155,7 @@
         <div class="hero__copy">
           <h1 class="hero__title" id="hero-title">
             <span class="hero__line">Social media</span>
-            <span class="hero__line hero__line--accent"><em>without filler</em></span>
+            <span class="hero__line hero__line--accent">without filler</span>
             <span class="hero__line">posts.</span>
           </h1>
           <p class="hero__lede">A Sarajevo studio for strategy, content, profile management and paid ads.</p>
@@ -188,61 +187,55 @@
           <p class="section-head__intro">Take one service or the full monthly package.</p>
         </header>
 
-        <ul class="ledger">
-          <li class="ledger__row">
-            <h3 class="ledger__title">Strategy &amp; positioning</h3>
-            <p class="ledger__desc">We research the market, competitors and what customers already say about you. You get brand messages and a choice of platforms.</p>
-          </li>
-          <li class="ledger__row">
-            <h3 class="ledger__title">Content &amp; production</h3>
-            <p class="ledger__desc">We write posts and make visuals, carousels and short video. We shoot on location or work from material you send.</p>
-          </li>
-          <li class="ledger__row">
-            <h3 class="ledger__title">Community management</h3>
-            <p class="ledger__desc">We publish to plan, answer comments and messages and note what the audience asks. For urgent situations we agree on a protocol in advance.</p>
-          </li>
-          <li class="ledger__row">
-            <h3 class="ledger__title">Paid ads</h3>
-            <p class="ledger__desc">We set up Meta and TikTok campaigns, test audiences and creative and move budget to what delivers.</p>
-          </li>
-          <li class="ledger__row">
-            <h3 class="ledger__title">Reports &amp; plan</h3>
-            <p class="ledger__desc">At the end of the month you get a report: what brought reach and conversation, and what didn't. Next month's plan changes based on those numbers.</p>
-          </li>
-        </ul>
+        <div class="services__grid">
+          <article class="service service--lead">
+            <h3 class="service__title">Strategy &amp; positioning</h3>
+            <p class="service__desc">We research the market, competitors and what customers already say about you. You get brand messages and a choice of platforms.</p>
+          </article>
+          <article class="service service--side">
+            <h3 class="service__title">Content &amp; production</h3>
+            <p class="service__desc">We write posts and make visuals, carousels and short video. We shoot on location or work from material you send.</p>
+          </article>
+          <article class="service">
+            <h3 class="service__title">Community management</h3>
+            <p class="service__desc">We publish to plan, answer comments and messages and note what the audience asks. For urgent situations we agree on a protocol in advance.</p>
+          </article>
+          <article class="service">
+            <h3 class="service__title">Paid ads</h3>
+            <p class="service__desc">We set up Meta and TikTok campaigns, test audiences and creative and move budget to what delivers.</p>
+          </article>
+          <article class="service">
+            <h3 class="service__title">Reports &amp; plan</h3>
+            <p class="service__desc">At the end of the month you get a report: what brought reach and conversation, and what didn't. Next month's plan changes based on those numbers.</p>
+          </article>
+        </div>
       </div>
     </section>
 
     <section class="section process" id="process" aria-labelledby="process-title">
-      <div class="wrap process__grid">
-        <div class="process__intro">
+      <div class="wrap">
+        <header class="process__head">
           <h2 id="process-title">How we work</h2>
           <p>Deadlines are confirmed before work starts.</p>
-        </div>
+        </header>
 
-        <ol class="steps">
-          <li class="step">
-            <p class="step__time">30 minutes</p>
-            <div class="step__body">
-              <h3>Conversation</h3>
-              <p>We get to know the business, the audience and what hasn't worked so far. You leave with a scope and budget range.</p>
-            </div>
-          </li>
-          <li class="step">
-            <p class="step__time">7–10 days</p>
-            <div class="step__body">
-              <h3>Plan</h3>
-              <p>We agree on tone, formats and posting rhythm. You get the plan in writing before the first post.</p>
-            </div>
-          </li>
-          <li class="step">
-            <p class="step__time">First two weeks</p>
-            <div class="step__body">
-              <h3>Kick-off</h3>
-              <p>We set up the calendar, write and design the first posts and, if needed, launch the first campaigns.</p>
-            </div>
-          </li>
-        </ol>
+        <div class="phases">
+          <article class="phase">
+            <p class="phase__time">30 minutes</p>
+            <h3>Conversation</h3>
+            <p>We get to know the business, the audience and what hasn't worked so far. You leave with a scope and budget range.</p>
+          </article>
+          <article class="phase">
+            <p class="phase__time">7–10 days</p>
+            <h3>Plan</h3>
+            <p>We agree on tone, formats and posting rhythm. You get the plan in writing before the first post.</p>
+          </article>
+          <article class="phase">
+            <p class="phase__time">First two weeks</p>
+            <h3>Kick-off</h3>
+            <p>We set up the calendar, write and design the first posts and, if needed, launch the first campaigns.</p>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -283,11 +276,11 @@
             </div>
             <div class="post__reel">
               <h3>An 18-second reel</h3>
-              <ol class="frames">
-                <li><span class="frames__time">00–03</span><div><strong>Hook</strong><span>The first line comes from what customers ask in comments.</span></div></li>
-                <li><span class="frames__time">03–11</span><div><strong>Proof</strong><span>The product in real use, no filters.</span></div></li>
-                <li><span class="frames__time">11–18</span><div><strong>Call to action</strong><span>Where to order and when the deadline is.</span></div></li>
-              </ol>
+              <div class="frames">
+                <div class="frame"><span class="frames__time">00–03</span><div><strong>Hook</strong><span>The first line comes from what customers ask in comments.</span></div></div>
+                <div class="frame"><span class="frames__time">03–11</span><div><strong>Proof</strong><span>The product in real use, no filters.</span></div></div>
+                <div class="frame"><span class="frames__time">11–18</span><div><strong>Call to action</strong><span>Where to order and when the deadline is.</span></div></div>
+              </div>
             </div>
             <p class="post__foot">Captions on. Music only if it helps.</p>
           </article>
@@ -316,22 +309,15 @@
           <h2 id="fit-title">Who this is for</h2>
         </header>
 
-        <div class="fit__lists">
+        <div class="fit__cols">
           <div class="fit-col fit-col--yes">
             <h3 class="fit-col__head"><span class="fit-col__mark" aria-hidden="true"></span>We're a good fit if</h3>
-            <ul>
-              <li>You have a product or service people actually use, even if that isn't visible on social media yet.</li>
-              <li>You know who you're talking to, or you're ready to pin that down before the first post.</li>
-              <li>You can make decisions without five rounds of approvals.</li>
-            </ul>
+            <p>You have a product or service people actually use, even if that isn't visible on social media yet. You know who you're talking to, or you're ready to pin that down before the first post, and you can make decisions without five rounds of approvals.</p>
           </div>
           <div class="fit-col fit-col--no">
             <h3 class="fit-col__head"><span class="fit-col__mark" aria-hidden="true"></span>We're not the right choice if</h3>
-            <ul>
-              <li>You're looking for the lowest price and a guarantee of going viral.</li>
-              <li>You want to be on every network just because competitors are.</li>
-              <li>You have no time for a short brief or for feedback during the month.</li>
-            </ul>
+            <p>You're looking for the lowest price and a guarantee of going viral. You want to be on every network just because competitors are.</p>
+            <p>You have no time for a short brief or for feedback during the month.</p>
           </div>
         </div>
       </div>

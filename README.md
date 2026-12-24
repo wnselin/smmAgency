@@ -32,9 +32,10 @@ newsletter, analytics, cookie banner, tracking pixel or third-party embed. The o
 ## Features
 
 - **Editorial design.** "Sarajevo poster meets newsroom ledger": ink, warm paper and one green
-  sampled from the supplied logo, expanded grotesque headlines, a few Newsreader Italic accents and
-  one diagonal cut in the hero. Headings are literal section names; there is no decorative
-  `01 / 02 / 03` numbering.
+  sampled from the supplied logo, expanded grotesque headlines, a green middle line in the hero and
+  one diagonal cut. Headings are literal section names; there is no decorative `01 / 02 / 03`
+  numbering. Services, process phases and fit criteria are set as editorial blocks and prose rather
+  than repeated lists.
 - **Copy that carries information.** Every sentence states a fact, an instruction or a clear
   opinion. No sentence is repeated across sections, and no heading is a poetic pairing. The FAQ has
   three distinct questions, and the contact instructions match what the studio needs to hear.
@@ -44,9 +45,9 @@ newsletter, analytics, cookie banner, tracking pixel or third-party embed. The o
   a client result.
 - **No external requests at runtime.** Fonts, styles, scripts and images are all served from this
   repository.
-- **Self-hosted fonts.** Archivo Expanded, Archivo and Newsreader Italic as subset WOFF2 files
-  (96,532 bytes total), covering Bosnian Latin `č ć đ š ž` and their uppercase forms. Licence texts
-  ship in `assets/fonts/licenses/`.
+- **Self-hosted fonts.** Archivo Expanded and Archivo as subset WOFF2 files (65,752 bytes total),
+  covering Bosnian Latin `č ć đ š ž` and their uppercase forms. The licence text ships in
+  `assets/fonts/licenses/`.
 - **Responsive and accessible.** Semantic landmarks, skip link, visible `:focus-visible` styles,
   native `<details>` for the FAQ and mobile menu, labels on the language switch, reduced-motion
   support, 44 px minimum touch targets and meaningful alt text. The page works without JavaScript;
@@ -100,8 +101,8 @@ mkdir -p /tmp/site && ln -s "$PWD" /tmp/site/smmAgency
 
 ## Assets and credits
 
-- **Fonts:** Archivo by Omnibus-Type and Newsreader by Production Type, both under the SIL Open Font
-  License 1.1. Licence texts are in `assets/fonts/licenses/`.
+- **Fonts:** Archivo by Omnibus-Type under the SIL Open Font License 1.1. The licence text is in
+  `assets/fonts/licenses/`.
 - **Photo:** "Shutter Speed", Pexels #15406294, used under the Pexels License. Converted to an
   ink-to-mint duotone and placed once in the hero.
 - **Logo:** supplied by the project owner for this demo. The removal of its dark background keeps

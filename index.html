@@ -36,7 +36,6 @@
 
   <link rel="preload" href="assets/fonts/archivo-expanded.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/archivo-body.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/newsreader-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/styles.css">
   <script src="assets/js/main.js" defer></script>
 
@@ -156,7 +155,7 @@
         <div class="hero__copy">
           <h1 class="hero__title" id="hero-title">
             <span class="hero__line">Društvene mreže</span>
-            <span class="hero__line hero__line--accent"><em>bez praznih</em></span>
+            <span class="hero__line hero__line--accent">bez praznih</span>
             <span class="hero__line">objava.</span>
           </h1>
           <p class="hero__lede">Sarajevski studio za strategiju, sadržaj, vođenje profila i plaćene oglase.</p>
@@ -188,61 +187,55 @@
           <p class="section-head__intro">Možete uzeti jednu uslugu ili kompletan mjesečni paket.</p>
         </header>
 
-        <ul class="ledger">
-          <li class="ledger__row">
-            <h3 class="ledger__title">Strategija i pozicioniranje</h3>
-            <p class="ledger__desc">Istražimo tržište, konkurenciju i ono što kupci već govore o vama. Dobijate poruke brenda i odabir platformi.</p>
-          </li>
-          <li class="ledger__row">
-            <h3 class="ledger__title">Sadržaj i produkcija</h3>
-            <p class="ledger__desc">Pišemo objave i pravimo vizuale, karusele i kratke video formate. Snimamo na lokaciji ili radimo od materijala koji pošaljete.</p>
-          </li>
-          <li class="ledger__row">
-            <h3 class="ledger__title">Vođenje mreža</h3>
-            <p class="ledger__desc">Objavljujemo po planu, odgovaramo na komentare i poruke i bilježimo šta publika pita. Za hitne situacije unaprijed dogovorimo protokol.</p>
-          </li>
-          <li class="ledger__row">
-            <h3 class="ledger__title">Plaćeni oglasi</h3>
-            <p class="ledger__desc">Postavljamo kampanje na Meti i TikToku, testiramo publike i kreative i prebacujemo budžet na ono što daje rezultat.</p>
-          </li>
-          <li class="ledger__row">
-            <h3 class="ledger__title">Izvještaji i plan</h3>
-            <p class="ledger__desc">Na kraju mjeseca dobijate izvještaj: šta je donijelo doseg i razgovor, a šta nije. Plan za sljedeći mjesec mijenjamo na osnovu tih brojki.</p>
-          </li>
-        </ul>
+        <div class="services__grid">
+          <article class="service service--lead">
+            <h3 class="service__title">Strategija i pozicioniranje</h3>
+            <p class="service__desc">Istražimo tržište, konkurenciju i ono što kupci već govore o vama. Dobijate poruke brenda i odabir platformi.</p>
+          </article>
+          <article class="service service--side">
+            <h3 class="service__title">Sadržaj i produkcija</h3>
+            <p class="service__desc">Pišemo objave i pravimo vizuale, karusele i kratke video formate. Snimamo na lokaciji ili radimo od materijala koji pošaljete.</p>
+          </article>
+          <article class="service">
+            <h3 class="service__title">Vođenje mreža</h3>
+            <p class="service__desc">Objavljujemo po planu, odgovaramo na komentare i poruke i bilježimo šta publika pita. Za hitne situacije unaprijed dogovorimo protokol.</p>
+          </article>
+          <article class="service">
+            <h3 class="service__title">Plaćeni oglasi</h3>
+            <p class="service__desc">Postavljamo kampanje na Meti i TikToku, testiramo publike i kreative i prebacujemo budžet na ono što daje rezultat.</p>
+          </article>
+          <article class="service">
+            <h3 class="service__title">Izvještaji i plan</h3>
+            <p class="service__desc">Na kraju mjeseca dobijate izvještaj: šta je donijelo doseg i razgovor, a šta nije. Plan za sljedeći mjesec mijenjamo na osnovu tih brojki.</p>
+          </article>
+        </div>
       </div>
     </section>
 
     <section class="section process" id="proces" aria-labelledby="process-title">
-      <div class="wrap process__grid">
-        <div class="process__intro">
+      <div class="wrap">
+        <header class="process__head">
           <h2 id="process-title">Kako radimo</h2>
           <p>Rokovi se potvrđuju prije početka rada.</p>
-        </div>
+        </header>
 
-        <ol class="steps">
-          <li class="step">
-            <p class="step__time">30 minuta</p>
-            <div class="step__body">
-              <h3>Razgovor</h3>
-              <p>Upoznamo posao, publiku i šta do sada nije radilo. Na kraju dobijate okvir saradnje i budžeta.</p>
-            </div>
-          </li>
-          <li class="step">
-            <p class="step__time">7–10 dana</p>
-            <div class="step__body">
-              <h3>Plan</h3>
-              <p>Dogovorimo ton, formate i ritam objava. Plan dobijate napismeno prije prve objave.</p>
-            </div>
-          </li>
-          <li class="step">
-            <p class="step__time">Prve dvije sedmice</p>
-            <div class="step__body">
-              <h3>Pokretanje</h3>
-              <p>Postavljamo kalendar, pišemo i dizajniramo prve objave i, ako treba, pokrećemo prve kampanje.</p>
-            </div>
-          </li>
-        </ol>
+        <div class="phases">
+          <article class="phase">
+            <p class="phase__time">30 minuta</p>
+            <h3>Razgovor</h3>
+            <p>Upoznamo posao, publiku i šta do sada nije radilo. Na kraju dobijate okvir saradnje i budžeta.</p>
+          </article>
+          <article class="phase">
+            <p class="phase__time">7–10 dana</p>
+            <h3>Plan</h3>
+            <p>Dogovorimo ton, formate i ritam objava. Plan dobijate napismeno prije prve objave.</p>
+          </article>
+          <article class="phase">
+            <p class="phase__time">Prve dvije sedmice</p>
+            <h3>Pokretanje</h3>
+            <p>Postavljamo kalendar, pišemo i dizajniramo prve objave i, ako treba, pokrećemo prve kampanje.</p>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -283,11 +276,11 @@
             </div>
             <div class="post__reel">
               <h3>Reel od 18 sekundi</h3>
-              <ol class="frames">
-                <li><span class="frames__time">00–03</span><div><strong>Kuka</strong><span>Prva rečenica iz komentara kupaca.</span></div></li>
-                <li><span class="frames__time">03–11</span><div><strong>Dokaz</strong><span>Proizvod u stvarnoj upotrebi, bez filtera.</span></div></li>
-                <li><span class="frames__time">11–18</span><div><strong>Poziv</strong><span>Gdje se naručuje i do kada traje rok.</span></div></li>
-              </ol>
+              <div class="frames">
+                <div class="frame"><span class="frames__time">00–03</span><div><strong>Kuka</strong><span>Prva rečenica iz komentara kupaca.</span></div></div>
+                <div class="frame"><span class="frames__time">03–11</span><div><strong>Dokaz</strong><span>Proizvod u stvarnoj upotrebi, bez filtera.</span></div></div>
+                <div class="frame"><span class="frames__time">11–18</span><div><strong>Poziv</strong><span>Gdje se naručuje i do kada traje rok.</span></div></div>
+              </div>
             </div>
             <p class="post__foot">Titlovi obavezni. Muzika samo ako pomaže.</p>
           </article>
@@ -316,22 +309,15 @@
           <h2 id="fit-title">Kome odgovaramo</h2>
         </header>
 
-        <div class="fit__lists">
+        <div class="fit__cols">
           <div class="fit-col fit-col--yes">
             <h3 class="fit-col__head"><span class="fit-col__mark" aria-hidden="true"></span>Dobro se uklapamo ako</h3>
-            <ul>
-              <li>Imate proizvod ili uslugu koju ljudi zaista koriste, a na mrežama se to još ne vidi.</li>
-              <li>Znate kome se obraćate, ili ste spremni da to utvrdimo prije prve objave.</li>
-              <li>Možete donositi odluke bez pet rundi odobrenja.</li>
-            </ul>
+            <p>Imate proizvod ili uslugu koju ljudi zaista koriste, a na mrežama se to još ne vidi. Znate kome se obraćate ili ste spremni da to utvrdimo prije prve objave, i možete donositi odluke bez pet rundi odobrenja.</p>
           </div>
           <div class="fit-col fit-col--no">
             <h3 class="fit-col__head"><span class="fit-col__mark" aria-hidden="true"></span>Nismo pravi izbor ako</h3>
-            <ul>
-              <li>Tražite najnižu cijenu i garanciju viralnosti.</li>
-              <li>Želite da budete na svakoj mreži samo zato što je konkurencija tamo.</li>
-              <li>Nemate vremena za kratak brif ni za povratnu informaciju tokom mjeseca.</li>
-            </ul>
+            <p>Tražite najnižu cijenu i garanciju viralnosti. Želite da budete na svakoj mreži samo zato što je konkurencija tamo.</p>
+            <p>Nemate vremena za kratak brif ni za povratnu informaciju tokom mjeseca.</p>
           </div>
         </div>
       </div>

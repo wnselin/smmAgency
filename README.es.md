@@ -34,9 +34,10 @@ Las únicas acciones son enlaces `mailto:` y `tel:`.
 ## Qué incluye
 
 - **Diseño editorial.** Concepto «cartel de Sarajevo con libro de redacción»: tinta, papel cálido y
-  un único verde tomado del logotipo aportado; titulares en grotesca expandida, unos pocos acentos
-  en cursiva de Newsreader y un corte diagonal en la portada. Los títulos nombran cada sección sin
-  numeración decorativa `01 / 02 / 03`.
+  un único verde tomado del logotipo aportado; titulares en grotesca expandida, línea central verde
+  en la portada y un corte diagonal. Los títulos nombran cada sección sin numeración decorativa
+  `01 / 02 / 03`. Los servicios, las fases de trabajo y los criterios de encaje se presentan como
+  bloques editoriales y prosa, no como listas repetidas.
 - **Texto que aporta información.** Cada frase expone un hecho, una instrucción o una opinión clara.
   Ninguna frase se repite entre bloques y los títulos no son poesía de plantilla. Las preguntas
   frecuentes son tres y distintas, y la instrucción de contacto pide lo que el estudio necesita.
@@ -45,8 +46,8 @@ Las únicas acciones son enlaces `mailto:` y `tel:`.
   piezas tipográficas (carrusel, publicación, reel, encuesta) y está marcado `Ilustrativni primjer` /
   `Illustrative example`, no como caso de cliente.
 - **Sin peticiones externas.** Fuentes, estilos, scripts e imágenes se sirven desde este repositorio.
-- **Fuentes alojadas aquí.** Archivo Expanded, Archivo y Newsreader Italic en WOFF2 recortados (96 532
-  bytes en total), con las letras bosnias `č ć đ š ž` y sus mayúsculas. Las licencias están en
+- **Fuentes alojadas aquí.** Archivo Expanded y Archivo en WOFF2 recortados (65 752 bytes en total),
+  con las letras bosnias `č ć đ š ž` y sus mayúsculas. El texto de la licencia está en
   `assets/fonts/licenses/`.
 - **Adaptable y accesible.** Elementos semánticos, enlace para saltar al contenido, `:focus-visible`
   visible, `<details>` nativos para las preguntas frecuentes y el menú móvil, etiquetas en el
@@ -102,8 +103,8 @@ mkdir -p /tmp/site && ln -s "$PWD" /tmp/site/smmAgency
 
 ## Materiales y créditos
 
-- **Fuentes:** Archivo (Omnibus-Type) y Newsreader (Production Type), bajo SIL Open Font License
-  1.1. Los textos están en `assets/fonts/licenses/`.
+- **Fuentes:** Archivo (Omnibus-Type), bajo SIL Open Font License 1.1. El texto de la licencia está
+  en `assets/fonts/licenses/`.
 - **Foto:** «Shutter Speed», Pexels #15406294, bajo licencia de Pexels. Convertida a duotono de tinta
   y menta y colocada una sola vez en la portada.
 - **Logotipo:** aportado por el propietario del proyecto para esta demo. Al quitar el fondo oscuro
